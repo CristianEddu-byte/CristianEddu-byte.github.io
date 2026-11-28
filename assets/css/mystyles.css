@@ -286,6 +286,13 @@ ul.timeline::before {
 
 .text-biografia {
     margin-top: 35px;
+    height: 500px;
+}
+
+.text-biografia img {
+    margin-top: 10px;
+    height: 300px;
+    width: 100%;
 }
 
 /*STYLES MOBILE STANDAR - SAMSUNG GALAXY A34*/
