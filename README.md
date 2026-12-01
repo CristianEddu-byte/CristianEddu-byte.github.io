@@ -17,3 +17,37 @@ Un sitio web responsive diseñado como portafolio profesional y currículum visu
 
 - ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) 
   
+## Convención de commits 
+
+A continuación se detalla la manera en que se manejan los commits de acuerdo a la acción realizada o modificación:
+
+**Features**
+Añade nueva funcionalidad, página o componente visual.
+```bash
+git commit -m "feat: agrega formulario de contacto"
+```
+**Fixes**
+Corrige errores de funcionamiento o fallos visuales (Design).
+```bash
+git commit -m "fix: corrige validación email" 
+```
+**Style**
+Cambios en el formato del código (espacios, indentación, punto y coma).
+```bash
+git commit -m "style: mejora espaciado header"
+```
+**Refactor** 
+Reorganiza o limpia el código sin cambiar su comportamiento ni añadir funcionalidades. 
+```bash
+git commit -m "refactor: reorganiza el código de contactame"
+```
+**Docs** 
+Crea, actualiza o elimina archivas de documentación. 
+```bash
+git commit -m "docs: actualiza arquitectura.md" 
+```
+**Chore** 
+Tareas de mantenimiento, configuración, dependencias o herramientas (sin tocar el código de la aplicación).
+```bash
+git commit -m "chore: actualiza .gitignore" 
+```
