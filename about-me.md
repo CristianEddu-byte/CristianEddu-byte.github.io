@@ -19,18 +19,19 @@ sections:
    section_id: biografia
    section_class: biografia
    background_style: bg-about
-   title: AUTOBIOGRAFIA
-   text: >
-    Nací en Reynosa, Tamaulipas, el 03 de febrero del 2002. Actualmente tengo 25 años, mi
-    nombre completo es Cristian Eduardo Del Angel Gutierrez. Tengo una carrera en Ing. en
-    Tecnologias de la información y Comunicaciones, este año (2027) tengo como meta seguir
-    formandome profesionalmente pues el inglés es mi próximo atributo a sumar en mi conocimiento.
+   title: AUTOBIOGRAFÍA
+   textOne: >
+    Nací en Reynosa, Tamaulipas, en el año del 2002. Actualmente tengo 25 años, mi
+    nombre completo es Cristian Eduardo Del Angel Gutierrez. Soy ingeniero en Tecnologías de la
+    Información y Comunicaciones. Este año mi meta es seguir formándome profesionalmente. El inglés
+    es la siguiente habilidad que quiero sumar.
     La especialidad en la que he decidido profundizar de esta carrera es ser desarrollador web,
-    pues justo de ahi nacio mi interés por esta materia o ciencias de estudio. También me interesa
-    el soporte técnico y generalmente todo lo relacionado a la tecnología, por ello muestro mis
-    servicios de técnico en este sitio en la sección de "Servicios". El nombre que he puesto a mi
-    negocio ('Xeliger') ha sido inspiración justo de un proyecto personal musical. Sin embargo, 
-    quiero separar ambos mundos y tener más seriedad por el contexto de este ámbito.
+    porque justo de ahí nació mi interés por esta área.  
+   textTwo: >
+    También me interesa el soporte técnico y generalmente todo lo relacionado a la tecnología, por 
+    ello muestro mis servicios de técnico en este sitio en la sección de "Servicios". El nombre que 
+    he puesto a mi negocio ('Xeliger') ha sido inspiración justo de un proyecto personal musical.   
+    Sin embargo, quiero mantener mi proyecto musical y mi perfil profesional como espacios distintos.
    imagen: https://res.cloudinary.com/i80erfoo/image/upload/v1795837213/image_90f9ddd.jpg
     
    

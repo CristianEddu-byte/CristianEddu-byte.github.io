@@ -1,15 +1,18 @@
 <section id="{{ section.section_id }}" class=" bg-about {{ section.section_class section.background_style }}">
 <div class="container text-center">
-    <div>
+    <div class="title-h2">
       <div>
         <h2 class="h2">{{ section.title }}</h2>
       </div>
-      <div class="divider border border-white"></div>
+      <div class="divider border"></div>
     </div>
 </div>
 <div class="container text-center text-biografia">
     <div class="text-white-50 p">
-        {{ section.text }}
+        {{ section.textOne }} 
+    </div>
+    <div class="text-white-50 p">
+        {{ section.textTwo }}
     </div>
     <img src="{{ section.imagen }}" alt="Imagen de desierto" />
 </div>

@@ -280,13 +280,34 @@ ul.timeline::before {
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
 }
 
+
+.title-h2 {
+    align-items: center;
+}
+
 .biografia h2 {
     color: var(--bs-white);
 }
 
+.border {
+    border:var(--bs-border-width) var(--bs-border-style) var(--bs-orange) !important;
+    max-width: 4rem;
+    margin: 1.5rem auto;
+    height: 0.2rem;
+    background-color: var(--bs-orange);
+}
+
 .text-biografia {
     margin-top: 35px;
-    height: 500px;
+
+}
+
+.text-biografia .p {
+  margin-bottom: 15px;
+  text-align: center;
+  font-weight: 600;
+  line-height: 1.7;
+  color: var(--bs-gray-200) !important;
 }
 
 .text-biografia img {
@@ -294,6 +315,7 @@ ul.timeline::before {
     height: 300px;
     width: 100%;
 }
+
 
 /*STYLES MOBILE STANDAR - SAMSUNG GALAXY A34*/
 @media (max-width: 360px)  {
