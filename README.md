@@ -42,7 +42,7 @@ Reorganiza o limpia el código sin cambiar su comportamiento ni añadir funciona
 git commit -m "refactor: reorganiza el código de contactame"
 ```
 **Docs** 
-Crea, actualiza o elimina archivas de documentación. 
+Crea, actualiza o elimina archivos de documentación. 
 ```bash
 git commit -m "docs: actualiza arquitectura.md" 
 ```
