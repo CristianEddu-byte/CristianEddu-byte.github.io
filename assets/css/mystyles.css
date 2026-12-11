@@ -74,7 +74,14 @@
   --bs-code-color: #d63384;
   --bs-highlight-bg: #fff3cd;
 }
-
+/* SECTION NAV */
+.navbar-brand img {
+    margin-top: -10px;
+    margin-left: -50px;
+    width: 180px;
+    height: 60px;
+    border-radius: 50px;
+}
 
 /* MASTHEAD */
 .align-self-end {
