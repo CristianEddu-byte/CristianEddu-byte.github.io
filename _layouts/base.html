@@ -37,7 +37,18 @@
         <script src="https://cdnjs.cloudflare.com/ajax/libs/SimpleLightbox/2.1.0/simpleLightbox.min.js"></script>
         <!-- Core theme JS-->
         <script src="assets/js/scripts.min.js"></script>
-   
+        <!-- JS local -->
+         <script>
+          const navbar = document.getElementById('mainNav');
+
+           window.addEventListener('scroll', () => {
+            if (window.scrollY > 0) {
+             navbar.classList.add('scrolled');
+            } else {
+             navbar.classList.remove('scrolled');
+            }
+           });
+         </script>
     </body>
 
 </html>
