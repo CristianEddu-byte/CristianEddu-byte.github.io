@@ -1,6 +1,6 @@
 header:
 - title: Sobre mi
-  url: /#about
+  url: /about-me 
 - title: Servicios
   url: /#services
 - title: Stack
