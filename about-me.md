@@ -19,7 +19,7 @@ sections:
    section_id: biografia
    section_class: biografia
    background_style: bg-about
-   title: AUTOBIOGRAFÍA
+   title: ACERCA DE MI
    textOne: >
     Nací en Reynosa, Tamaulipas, en el año del 2002. Actualmente tengo 25 años, mi
     nombre completo es Cristian Eduardo Del Angel Gutierrez. Soy ingeniero en Tecnologías de la
