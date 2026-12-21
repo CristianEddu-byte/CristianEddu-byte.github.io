@@ -78,14 +78,6 @@ sections:
         imagen: https://res.cloudinary.com/i80erfoo/image/upload/w_950,h_750,f_auto,q_auto/v1792507012/6.jpg
         url: '#'
 
-  - type: aside.html
-    section_id: aside
-    title: Mis Proyectos
-    actions:
-      - title: Repositorio - GitHub
-        url: https://github.com/CristianEddu-byte/CristianEddu-byte.github.io.git
-        class: btn-light
-
   - type: members.html
     section_id: member
     title: Tecnologías aplicadas

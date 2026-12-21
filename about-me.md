@@ -33,7 +33,14 @@ sections:
     he puesto a mi negocio ('Xeliger') ha sido inspiración justo de un proyecto personal musical.   
     Sin embargo, quiero mantener mi proyecto musical y mi perfil profesional como espacios distintos.
    imagen: https://res.cloudinary.com/i80erfoo/image/upload/v1795837213/image_90f9ddd.jpg
-    
+
+ - type: aside.html
+   section_id: aside
+   title: Mis Proyectos
+   actions:
+      - title: Repositorio - GitHub
+        url: https://github.com/CristianEddu-byte/CristianEddu-byte.github.io.git
+        class: btn-light
    
 
 
