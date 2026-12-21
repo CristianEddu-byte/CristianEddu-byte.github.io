@@ -45,39 +45,6 @@ sections:
         text: Actualizaciones de aplicaciones y configuraciones de preferencia
         icon: bi-tools
 
-  - type: portfolio.html
-    # this section has always ID 'portfolio'
-    #section_id: portfolio
-    #background_style: bg-dark
-    projects:
-      - title: Proyecto 1
-        text: Este es el primer proyecto
-        # the images are located in:
-        # img/portfolio/fullsize
-        # img/portfolio/thumbnails
-        imagen: https://res.cloudinary.com/i80erfoo/image/upload/w_950,h_750,f_auto,q_auto/v1792506983/1.jpg
-        url: '#'
-      - title: Proyecto 2
-        text: Este es el segundo proyecto
-        imagen: https://res.cloudinary.com/i80erfoo/image/upload/w_950,h_750,f_auto,q_auto/v1792507000/2.jpg
-        url: '#'
-      - title: Proyecto 3
-        text: Este es el tercer proyecto
-        imagen: https://res.cloudinary.com/i80erfoo/image/upload/w_950,h_750,f_auto,q_auto/v1792507008/3.jpg
-        url: '#'
-      - title: Proyecto 4
-        text: Este es el cuarto proyecto
-        imagen: https://res.cloudinary.com/i80erfoo/image/upload/w_950,h_750,f_auto,q_auto/v1792506980/4.jpg
-        url: '#'
-      - title: Proyecto 5
-        text: Este es el quinto proyecto
-        imagen: https://res.cloudinary.com/i80erfoo/image/upload/w_950,h_750,f_auto,q_auto/v1792506980/5.jpg
-        url: '#'
-      - title: Proyecto 6
-        text: Este es el sexto proyecto
-        imagen: https://res.cloudinary.com/i80erfoo/image/upload/w_950,h_750,f_auto,q_auto/v1792507012/6.jpg
-        url: '#'
-
   - type: members.html
     section_id: member
     title: Tecnologías aplicadas
