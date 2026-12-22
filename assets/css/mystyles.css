@@ -345,6 +345,13 @@ ul.timeline::before {
     width: 100%;
 }
 
+.section-carrusel {
+    padding: 5rem 0;
+}
+
+.bg-carrusel {
+    background-color: var(--bs-secondary);
+}
 
 /*STYLES MOBILE STANDAR - SAMSUNG GALAXY A34*/
 @media (max-width: 360px)  {

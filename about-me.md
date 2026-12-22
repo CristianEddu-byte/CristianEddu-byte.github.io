@@ -75,4 +75,9 @@ sections:
         imagen: https://res.cloudinary.com/i80erfoo/image/upload/w_950,h_750,f_auto,q_auto/v1792507012/6.jpg
         url: '#'
 
+ - type: carrusel-about.html
+   section_id: carrusel
+   actions:
+
+
 ---
