@@ -353,6 +353,39 @@ ul.timeline::before {
     background-color: var(--bs-secondary);
 }
 
+.slider {
+    width: 75vw;
+    height: auto;
+    margin: auto;
+    overflow: hidden;
+}
+
+.slider .slider-track {
+   display: flex;
+   animation: scroll 40s linear infinite;
+   -webkit-animation: scroll 40s linear infinite;
+   width: calc(200px * 21);
+}
+
+.slider .slide {
+    width: 120px;
+}
+
+.slider .slide img {
+    width: 70px;
+}
+
+@keyframes scroll {
+    0% {
+        -webkit-transform: translateX(0);
+        transform: translateX(0);
+    }
+    100% {
+        -webkit-transform: translateX(calc(-200px * 7));
+        transform: translateX(calc(-200px * 7));
+    }
+}
+
 /*STYLES MOBILE STANDAR - SAMSUNG GALAXY A34*/
 @media (max-width: 360px)  {
  .align-self-baseline {
