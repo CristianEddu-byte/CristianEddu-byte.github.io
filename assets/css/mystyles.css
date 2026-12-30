@@ -353,8 +353,18 @@ ul.timeline::before {
     background-color: var(--bs-secondary);
 }
 
+.title-carrusel {
+ display: flex;
+ justify-content: center;
+ font-family: var(--bs-font-monospace);
+ color: var(--bs-white);
+ letter-spacing: 3px;
+ font-size: 20px;
+ height: 70px;
+}
+
 .slider {
-    width: 75vw;
+    width: 100%;
     height: auto;
     margin: auto;
     overflow: hidden;

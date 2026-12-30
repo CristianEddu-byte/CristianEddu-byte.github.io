@@ -77,6 +77,7 @@ sections:
 
  - type: carrusel-about.html
    section_id: carrusel
+   title: Tecnologías usadas 
    actions:
 
 
