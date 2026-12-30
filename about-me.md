@@ -80,5 +80,11 @@ sections:
    title: Tecnologías usadas 
    actions:
 
+ - type: certificaciones.html
+   section_id: certificaciones
+   title: Certificaciones
+   cursos: 
+  
+
 
 ---

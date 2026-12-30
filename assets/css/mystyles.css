@@ -211,6 +211,8 @@ ul.timeline::before {
 }
 
 /* SECTION ABOUT ME */
+
+/*Seccion de página*/
 .bg-about {
  background-color: var(--bs-secondary);
  padding-top: 5rem;
@@ -222,6 +224,7 @@ ul.timeline::before {
     display: flex;
 }
 
+/*Seccion de header*/
 .left-about {
     width: 45%;
     height: 90vh;
@@ -309,7 +312,7 @@ ul.timeline::before {
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
 }
 
-
+/*seccion "Acerca de mi*/
 .title-h2 {
     align-items: center;
 }
@@ -345,6 +348,7 @@ ul.timeline::before {
     width: 100%;
 }
 
+/*seccion carrusel*/
 .section-carrusel {
     padding: 5rem 0;
 }
