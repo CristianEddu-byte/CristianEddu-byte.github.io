@@ -389,6 +389,19 @@ ul.timeline::before {
     width: 70px;
 }
 
+/* seccion certificaciones */
+.section-certificaciones {
+ height: auto;
+ width: 100%;
+ padding: 5rem 0;
+}
+
+.bg-certificaciones {
+ background-color: var(--bs-secondary);
+}
+
+
+
 @keyframes scroll {
     0% {
         -webkit-transform: translateX(0);
