@@ -36,7 +36,7 @@ sections:
 
  - type: aside.html
    section_id: aside
-   title: Mis Proyectos
+   title: MIS PROYECTOS
    actions:
       - title: Repositorio - GitHub
         url: https://github.com/CristianEddu-byte/CristianEddu-byte.github.io.git
@@ -82,7 +82,8 @@ sections:
 
  - type: certificaciones.html
    section_id: certificaciones
-   title: Certificaciones
+   firstTitle: MIS 
+   twoTitle: CERTIFICACIONES
    cursos: 
   
 

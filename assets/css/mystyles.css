@@ -396,6 +396,24 @@ ul.timeline::before {
  padding: 5rem 0;
 }
 
+.section-certificaciones div:nth-child(1) {
+    display: flex;
+    color: white;
+    justify-content: center;
+}
+
+.section-certificaciones div div:nth-child(1) {
+    margin-right: 10px;
+    font-family: var(--bs-font-sans-serif);
+    font-size: 2rem;
+}
+
+.section-certificaciones div div:nth-child(2) {
+    font-family: var(--bs-font-sans-serif);
+    font-size: 2rem;
+    color: var(--bs-primary) !important;
+}
+
 .bg-certificaciones {
  background-color: var(--bs-secondary);
 }
